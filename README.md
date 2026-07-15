@@ -1,3 +1,15 @@
+---
+title: AI Resume Analyzer
+emoji: 📄
+colorFrom: blue
+colorTo: indigo
+sdk: streamlit
+sdk_version: "1.49.0"
+app_file: app.py
+pinned: false
+---
+
+
 # AI Resume Analyzer
 
 An AI-powered Resume Analyzer built with **Python** and **Streamlit** that evaluates resumes, extracts candidate information, predicts career fields, calculates ATS compatibility with job descriptions, generates resume quality scores, and provides personalized improvement suggestions.
